@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo dinámico de MoiTech Hardware generado mediante XML, XSD y XSLT.">
+    <title>MoiTech Hardware | Catálogo XML</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">MoiTech<span>Hardware</span></a>
+            <nav aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="about.html">Nosotros</a></li>
+                    <li><a href="catalog.html" aria-current="page">Catálogo XML</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container animate-fade">
+                <span class="hero-badge">Arquitectura XML + XSD + XSLT</span>
+                <h1>Catálogo Dinámico de Componentes</h1>
+                <p>Inventario cargado en tiempo real desde <code>datos.xml</code>, validado mediante esquema <code>catalogo.xsd</code> y transformado dinámicamente con <code>catalogo.xsl</code>.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                
+                <!-- Barra de control y filtro XSLT -->
+                <div class="catalog-controls">
+                    <div>
+                        <strong>Fuente de datos:</strong> <code>xml/datos.xml</code> + <code>xml/catalogo.xsl</code>
+                    </div>
+                    <div>
+                        <label for="categoryFilter"><strong>Filtrar por categoría: </strong></label>
+                        <select id="categoryFilter" class="form-control" style="width: auto; display: inline-block; margin-left: 0.5rem;">
+                            <option value="Todas">Todas las categorías</option>
+                            <option value="Procesadores">Procesadores</option>
+                            <option value="Tarjetas Gráficas">Tarjetas Gráficas</option>
+                            <option value="Placas Base">Placas Base</option>
+                            <option value="Periféricos">Periféricos</option>
+                            <option value="Monitores">Monitores</option>
+                            <option value="Memoria y Almacenamiento">Memoria y Almacenamiento</option>
+                            <option value="Fuentes y Gabinetes">Fuentes y Gabinetes</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Contenedor donde XSLTProcessor inserta el HTML generado -->
+                <div id="catalogContainer" aria-live="polite">
+                    <p>Cargando catálogo desde XML...</p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 MoiTech Hardware — Desarrollado por <strong>Moisés Abraham Feliz Cuello</strong> (UCATEBA).</p>
+            <p>Diseño de Páginas y Aplicaciones Web I • HTML5 + CSS3 + XML/XSLT</p>
+        </div>
+    </footer>
+
+    <script src="js/catalog.js"></script>
+</body>
+</html>

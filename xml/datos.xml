@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalogo.xsl"?>
+<catalogo xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:noNamespaceSchemaLocation="catalogo.xsd">
+
+    <producto id="PROD-01">
+        <categoria>Procesadores</categoria>
+        <nombre>AMD Ryzen 5 5600G</nombre>
+        <marca>AMD</marca>
+        <precio>135.00</precio>
+        <stock>12</stock>
+        <especificaciones>6 núcleos, 12 hilos, frecuencia boost de 4.4 GHz, gráficos integrados Radeon Vega 7, socket AM4.</especificaciones>
+    </producto>
+
+    <producto id="PROD-02">
+        <categoria>Tarjetas Gráficas</categoria>
+        <nombre>AMD Radeon RX 6600 8GB</nombre>
+        <marca>Sapphire / AMD</marca>
+        <precio>215.00</precio>
+        <stock>5</stock>
+        <especificaciones>8 GB GDDR6, arquitectura RDNA 2, PCIe 4.0, ideal para gaming competitivo en 1080p Ultra.</especificaciones>
+    </producto>
+
+    <producto id="PROD-03">
+        <categoria>Placas Base</categoria>
+        <nombre>ASUS Pro B550M-C</nombre>
+        <marca>ASUS</marca>
+        <precio>118.00</precio>
+        <stock>8</stock>
+        <especificaciones>Formato Micro-ATX, socket AM4, soporte DDR4 hasta 4600MHz, doble ranura M.2 NVMe y PCIe 4.0.</especificaciones>
+    </producto>
+
+    <producto id="PROD-04">
+        <categoria>Periféricos</categoria>
+        <nombre>Teclado Magnético Aula F75 HE</nombre>
+        <marca>AULA</marca>
+        <precio>105.00</precio>
+        <stock>3</stock>
+        <especificaciones>Switches magnéticos Hall Effect con Rapid Trigger ajustable, formato compacto 75% e iluminación RGB.</especificaciones>
+    </producto>
+
+    <producto id="PROD-05">
+        <categoria>Monitores</categoria>
+        <nombre>Monitor Gaming FHD 24" 165Hz</nombre>
+        <marca>Grebear</marca>
+        <precio>149.00</precio>
+        <stock>7</stock>
+        <especificaciones>Panel rápido Full HD 1920x1080, tasa de refresco de 165Hz, tiempo de respuesta 1ms y FreeSync.</especificaciones>
+    </producto>
+
+    <producto id="PROD-06">
+        <categoria>Periféricos</categoria>
+        <nombre>Mouse Gaming Ultraligero Cobra</nombre>
+        <marca>Razer</marca>
+        <precio>42.00</precio>
+        <stock>15</stock>
+        <especificaciones>Sensor óptico de 8500 DPI, switches ópticos Gen-3, cable Speedflex y peso ultraligero de 58 gramos.</especificaciones>
+    </producto>
+
+    <producto id="PROD-07">
+        <categoria>Memoria y Almacenamiento</categoria>
+        <nombre>Kit Memoria RAM 32GB (2x16GB) DDR4</nombre>
+        <marca>Corsair</marca>
+        <precio>68.00</precio>
+        <stock>10</stock>
+        <especificaciones>Frecuencia de 3200 MHz CL16, disipador de aluminio de bajo perfil, optimizado para multitarea y desarrollo.</especificaciones>
+    </producto>
+
+    <producto id="PROD-08">
+        <categoria>Fuentes y Gabinetes</categoria>
+        <nombre>Fuente de Poder 600W 80+ Certified</nombre>
+        <marca>MSI</marca>
+        <precio>59.00</precio>
+        <stock>2</stock>
+        <especificaciones>Certificación de eficiencia 80 Plus, ventilador silencioso de 120mm y protecciones eléctricas completas.</especificaciones>
+    </producto>
+
+</catalogo>
